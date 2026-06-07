@@ -1,0 +1,16 @@
+# Build
+build/
+release/
+
+# Qt
+*.pro.user
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# IDE
+.vscode/
+.qt/
+*.swp
+*.swo
+*~
